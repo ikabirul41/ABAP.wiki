@@ -1,12 +1,12 @@
 Open SQL complete guide:
--------------------------------------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------
 Read the blog for a basic understanding of how SQL works ( example given with snapshots):
 [Complete SQL guide](https://blogs.sap.com/2014/05/21/a-complete-guide-to-opensql-statements-step-by-step-tutorial-with-screenshots/)
 
 PN: The examples do not adhere to the latest syntax.
 
 New SQL Syntaxes:
--------'-------------------------------------------------------------------------------------------------------------------------------------------------
+---------------------------------------------------------------------------------------------------
 Inline declaration: With NW 740 onwards it is possible to declare the [variable/table/work area] within the SQL. 
 For example: 
 SELECT from <table>  
